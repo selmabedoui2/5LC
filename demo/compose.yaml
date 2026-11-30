@@ -4,7 +4,7 @@ x-demo:
 
 services:
   web:
-    image: ghcr.io/selmabedoui2/5lc-web:placeholder
+    image: ghcr.io/selmabedoui2/5lc-frontend:ba2c3eb2f6ebacc4c27d38fb3bf88ebda6723913
     depends_on:
       backend:
         condition: service_healthy
@@ -16,7 +16,7 @@ services:
       start_period: 5s
 
   backend:
-    image: ghcr.io/selmabedoui2/5lc-backend:placeholder
+    image: ghcr.io/selmabedoui2/5lc-backend:ba2c3eb2f6ebacc4c27d38fb3bf88ebda6723913
     depends_on:
       db:
         condition: service_healthy
