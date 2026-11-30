@@ -51,8 +51,8 @@ From `backend`, configure the shared connection:
 
 ```powershell
 $env:SPRING_PROFILES_ACTIVE = 'supabase'
-$env:SPRING_DATASOURCE_URL = 'jdbc:postgresql://aws-1-us-west-2.pooler.supabase.com:5432/postgres?sslmode=require'
-$env:SPRING_DATASOURCE_USERNAME = 'postgres.ykvwxfhnpocicvyevghs'
+$env:SPRING_DATASOURCE_URL = 'jdbc:postgresql://YOUR_SUPABASE_HOST:5432/postgres?sslmode=require'
+$env:SPRING_DATASOURCE_USERNAME = 'YOUR_SUPABASE_DATABASE_USER'
 
 $dbSecret = Read-Host 'Database password' -AsSecureString
 $env:SPRING_DATASOURCE_PASSWORD = [System.Net.NetworkCredential]::new('', $dbSecret).Password
